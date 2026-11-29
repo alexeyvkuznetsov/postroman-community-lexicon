@@ -10,7 +10,7 @@ __pycache__/
 *.vec
 *.xml
 /data/input_manifest.local.json
-/results/
+#/results/
 
 # Local source files; never commit before licence review
 #/models/*

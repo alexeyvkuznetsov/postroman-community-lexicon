@@ -1,0 +1,31 @@
+{
+  "python": "3.12.8",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "networkx": "3.7",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0",
+    "gensim": "4.4.0",
+    "matplotlib": "3.11.2"
+  },
+  "model": "postroman_plain_mc5.model",
+  "model_sha256": "0cf2c213e41154b2c2b45583142aba7fbaaa1860593fbff9d783f3bb43437fab",
+  "targets": [
+    "populus",
+    "gens",
+    "natio",
+    "plebs",
+    "ciuitas",
+    "ecclesia",
+    "congregatio",
+    "societas",
+    "multitudo",
+    "turba",
+    "uulgus"
+  ],
+  "first_order": 6,
+  "second_order": 4,
+  "edge_rule": "union of directed neighbour selections; undirected display; no additional similarity edges",
+  "layout_seed": 42
+}

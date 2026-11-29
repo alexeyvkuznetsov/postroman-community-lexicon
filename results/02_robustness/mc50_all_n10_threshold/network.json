@@ -1,0 +1,22 @@
+{
+  "python": "3.12.8",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "networkx": "3.7",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0",
+    "gensim": "4.4.0",
+    "matplotlib": "3.11.2"
+  },
+  "neighbors": 10,
+  "kind": "threshold",
+  "nodes": 79,
+  "edges": 306,
+  "density": 0.09931840311587146,
+  "components": 1,
+  "threshold": 0.47320069855062247,
+  "modularity": 0.5641354555595667,
+  "selected_seed": 1,
+  "communities": 6
+}

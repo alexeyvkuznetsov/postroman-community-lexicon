@@ -6,7 +6,7 @@ __pycache__/
 .vscode/
 .idea/
 *.zip
-*.model
+#*.model
 *.vec
 *.xml
 /data/input_manifest.local.json

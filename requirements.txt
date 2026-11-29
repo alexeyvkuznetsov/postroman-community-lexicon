@@ -1,0 +1,10 @@
+# Python 3.12 recommended (source experiment used 3.12.8).
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.12,<2
+networkx>=3.3,<4
+igraph>=0.11,<2
+leidenalg>=0.10,<1
+gensim==4.4.0
+matplotlib>=3.8,<4
+jupyterlab>=4,<5

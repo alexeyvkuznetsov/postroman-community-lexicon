@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+*.zip
+*.model
+*.vec
+*.xml
+/data/input_manifest.local.json
+/results/
+
+# Local source files; never commit before licence review
+/models/*
+!/models/.gitkeep
+/raw_xml/*
+!/raw_xml/.gitkeep
+/data/corpus_*.txt
+/data/texts/

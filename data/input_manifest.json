@@ -1,0 +1,509 @@
+{
+  "source_files": {
+    "data/metadata.csv": "e8bb33d323482ef93c7db6dfbb5d164702e92039bfd23d4202b8c9cf9928d718",
+    "data/summary.json": "358bafd74ce7400844313f1c6cd34d9c739b9edb5a2029b790d819538810f4a8",
+    "data/vocabulary_plain.csv": "73cd781d7082bc578c836baab568d7ebad161c20ef707538b6ccac1006327d2a",
+    "docs/section_rules.csv": "77de9649f41e696aaa6ce3b183aa1898f84c4e8f25aaac05bf092c10b8234363",
+    "docs/lemma_corrections.csv": "779ed683524ecfbc96535ac89731990056e411624172d1479751652f8cb0bf21",
+    "results/model_selection.csv": "aa69564ace7ca9952205ac0a33c593c486dd4f92c5b20b95596351c8e8a112aa",
+    "results/training_log.csv": "83bb5630caf6fea4ceb5646c930f9aabc3334f63ff32d6e9d11231ef533ce353"
+  },
+  "design_files": {
+    "data/community_source_coverage.csv": "161bc819109c0fbe3657eb6f5ce4d573bee73842a16891ddc350d3fa8f141c56",
+    "data/target_lemmas.csv": "f37d8da09f32e462728ad6ddd9746f20b93ba50541a6317deacce5c237253e49",
+    "data/diagnostic_lemmas.csv": "176fdacd2885376f3883c1169e98aa80de62df889ad419b75326d8dd47a9c3d6"
+  },
+  "corpus": {
+    "period": "450–800 CE",
+    "documents": 2105,
+    "formats": {
+      "pos": {
+        "tokens": 5220742,
+        "sequences": 235433,
+        "vocabulary": 35310,
+        "vocab_min5": 19764,
+        "vocab_min10": 15003,
+        "vocab_min50": 7003
+      },
+      "plain": {
+        "tokens": 5220742,
+        "sequences": 235433,
+        "vocabulary": 31837,
+        "vocab_min5": 17932,
+        "vocab_min10": 13776,
+        "vocab_min50": 6666
+      }
+    },
+    "nonempty_documents": 2105,
+    "empty_documents": [],
+    "removed_personalname": 481,
+    "removed_empty_sequences": 2,
+    "exact_duplicate_groups": {
+      "pos": 0,
+      "plain": 0
+    },
+    "corpus_pos_sha256": "1a1874081cc3b186d24f399ec88357ab808fd00143cd5eaad284a20a58215086",
+    "corpus_plain_sha256": "4c98b49a3f14f8ec5271762620728166b9681fed18ed80e36b1c946f20aa70e9",
+    "lemma_corrections": {
+      "count": 945,
+      "documents": 250,
+      "sha256": "779ed683524ecfbc96535ac89731990056e411624172d1479751652f8cb0bf21"
+    }
+  },
+  "models": [
+    {
+      "format": "plain",
+      "min_count": "5",
+      "selected_seed": "3",
+      "vocabulary": "17932",
+      "mean_pairwise_jaccard": "0.5528221161920833",
+      "agreement_score": "0.5577585468149993",
+      "margin": "0.0012423840702320277",
+      "model": "postroman_plain_mc5.model",
+      "model_sha256": "0cf2c213e41154b2c2b45583142aba7fbaaa1860593fbff9d783f3bb43437fab",
+      "vec": "postroman_plain_mc5.vec",
+      "vec_sha256": "8ac640247b57b4d954a69c38b67ac1ba358093151557206ac38116341ace2fc1"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "selected_seed": "3",
+      "vocabulary": "6666",
+      "mean_pairwise_jaccard": "0.59292497526163",
+      "agreement_score": "0.5965378410756309",
+      "margin": "0.00010461753032497967",
+      "model": "postroman_plain_mc50.model",
+      "model_sha256": "9422a89858b1ef124ba25f42d0a778b598feb8150c5e359467e7092a1c74022e",
+      "vec": "postroman_plain_mc50.vec",
+      "vec_sha256": "96e50ff52a1f595953461c0f76e078c0bec0c712e1a116370042c801fb0bc0be"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "selected_seed": "3",
+      "vocabulary": "19764",
+      "mean_pairwise_jaccard": "0.5409698935426516",
+      "agreement_score": "0.5452971756005619",
+      "margin": "0.002364954098778682",
+      "model": "postroman_pos_mc5.model",
+      "model_sha256": "dd585f84a5b9db3c859d336ed248521d09d4e0e80a017297dc63c7b68ece2a05",
+      "vec": "postroman_pos_mc5.vec",
+      "vec_sha256": "310f33fb66bb54cb4531c17367530478fc2f24192de5b43188eed0bac48a9390"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "selected_seed": "5",
+      "vocabulary": "7003",
+      "mean_pairwise_jaccard": "0.5899460528512589",
+      "agreement_score": "0.5953870159095616",
+      "margin": "0.0021388506603317037",
+      "model": "postroman_pos_mc50.model",
+      "model_sha256": "6bc09a3fab6e0b2ea8d9fb5e77ce82c6b148508d32ebaf235901bd8c490b62b9",
+      "vec": "postroman_pos_mc50.vec",
+      "vec_sha256": "f2e49ccd6f514fb9efa15e21b1710b242299a312f26da1806212047928ab2b6d"
+    }
+  ],
+  "runs": [
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "1",
+      "seconds": "129.938",
+      "sha256": "fa39f42d04e1cdde48127347edbfb1c3591c74e40743b3bbd9d58809ce6a77d7",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed1.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "2",
+      "seconds": "139.063",
+      "sha256": "6fe93b1770b3af5b888deae1a20d7868d2a286af5ec6dbc66503d4ec3c4aa59b",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed2.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "3",
+      "seconds": "141.547",
+      "sha256": "0cf2c213e41154b2c2b45583142aba7fbaaa1860593fbff9d783f3bb43437fab",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed3.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "4",
+      "seconds": "141.625",
+      "sha256": "fbfca21219d6055871b9e56d5c304064415ae1bc27a2d27e6367c4d2b979310d",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed4.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "5",
+      "seconds": "143.359",
+      "sha256": "5d828d9137626877e2c1db2faa0fc2bc80cabebfe649a0c1b9854d2645c9cf37",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed5.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "6",
+      "seconds": "143.547",
+      "sha256": "bc29b04c88b3cb6173a2d577be41da457b68b9d23229c4d7ec4f5df8219f1a6f",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed6.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "7",
+      "seconds": "145.046",
+      "sha256": "74eb22b6b1ee40bf5ed8812452f73b7d7e438c186a4adfa19e8b437d4b1840ba",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed7.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "8",
+      "seconds": "144.203",
+      "sha256": "d2d063918e59504198589bd06048dd0fa23f2a91ab44e6f59500d05dcc6c8c7f",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed8.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "9",
+      "seconds": "145.375",
+      "sha256": "ebe8a017d374326027f50fe9090c3b9e70174c33cf70f7f2d5182f5ff1bdf006",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed9.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "5",
+      "seed": "10",
+      "seconds": "143.984",
+      "sha256": "5200445ee57a33d0ecb1359bf0b900a6a911d731ba34f8d71a6ea6023313d0cd",
+      "status": "trained",
+      "vocabulary": "17932",
+      "file": "runs\\postroman_plain_mc5_seed10.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "1",
+      "seconds": "126.515",
+      "sha256": "6a0fba3cb5de98357f441874bcd692bd450d256c1260b646d015cf2ca3573046",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed1.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "2",
+      "seconds": "123.031",
+      "sha256": "c3984e16a277bc935e6639ac58305ad2785ee51a2606aea99872b22c40292593",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed2.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "3",
+      "seconds": "125.953",
+      "sha256": "9422a89858b1ef124ba25f42d0a778b598feb8150c5e359467e7092a1c74022e",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed3.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "4",
+      "seconds": "128.391",
+      "sha256": "1fd11ff2748ab59784a4e06ae5d589ef6bb50a29018b7933d58041b100d5ab6c",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed4.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "5",
+      "seconds": "127.469",
+      "sha256": "44c44eb047fe97151191173dea5715a4adda84f8ab1fbafd133511804ca5abf7",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed5.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "6",
+      "seconds": "126.765",
+      "sha256": "286983facad0054ec55b3aab69c6a4efecefe7a1aa066f0aa6f8d62812091edb",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed6.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "7",
+      "seconds": "127.984",
+      "sha256": "faac55541b2972e46bc77956ce942c5a373e5e342be9ba0f548a963be31b11bb",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed7.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "8",
+      "seconds": "128.063",
+      "sha256": "c204a1efc6d3e68de52f3a7fd739d9d02a7b7d5b7e6d10ddb23cb7aa6a780e7b",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed8.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "9",
+      "seconds": "127.156",
+      "sha256": "d4b7456dec36874de2c4ee88f24cfa601cc8e43e9fed58e1f9fd75839f92d85c",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed9.model"
+    },
+    {
+      "format": "plain",
+      "min_count": "50",
+      "seed": "10",
+      "seconds": "121.015",
+      "sha256": "31ec65a47538a43645084301c6533504b05158bab2d289006f5591c221eea009",
+      "status": "trained",
+      "vocabulary": "6666",
+      "file": "runs\\postroman_plain_mc50_seed10.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "1",
+      "seconds": "149.157",
+      "sha256": "29c05553ac8f553a12fd6dbf585a8035ad9af6f9e7c8ddc430ef6f367e222fe1",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed1.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "2",
+      "seconds": "149.047",
+      "sha256": "02be3cb85b976d4093034306ef68174266f68bcff2a2273e3149dbdb3182b3d7",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed2.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "3",
+      "seconds": "66.594",
+      "sha256": "dd585f84a5b9db3c859d336ed248521d09d4e0e80a017297dc63c7b68ece2a05",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed3.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "4",
+      "seconds": "114.609",
+      "sha256": "febf1f71c0a6307d5b4b9bdfc53cd7baa2e60439cb278bc524eee94f73b4b583",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed4.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "5",
+      "seconds": "123.609",
+      "sha256": "2be8d42b16d5e2c3c49d1b125ccbf90a9345c579e85163baf5ca4bf0bdfb013c",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed5.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "6",
+      "seconds": "45.438",
+      "sha256": "77be547159d89050281331ba069b3e12a252a4a18acb22d49fb2031f6257af69",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed6.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "7",
+      "seconds": "49.0",
+      "sha256": "8e0301f740058f277e5c4904c46bc8033492a594516a515aa54a27481be601fd",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed7.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "8",
+      "seconds": "52.453",
+      "sha256": "06273bd9e7a1fb1b8be3e1948c9d9730755401f442253b972cc15234a0bcaefb",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed8.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "9",
+      "seconds": "52.281",
+      "sha256": "8ebf69e95056c137e5a82f0f03402be5ec75fc027e0c3b9bee25edf5e3c9dee7",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed9.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "5",
+      "seed": "10",
+      "seconds": "52.875",
+      "sha256": "8e839e8401b27038c3518580e5023c66c91547572d0ed2e9cd2fcf981b2ad54b",
+      "status": "trained",
+      "vocabulary": "19764",
+      "file": "runs\\postroman_pos_mc5_seed10.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "1",
+      "seconds": "49.484",
+      "sha256": "e381293227759d47c2f06936249693eda54f590152ed43527cf1deb3fc7f5c10",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed1.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "2",
+      "seconds": "50.125",
+      "sha256": "782278632ae741d65afa925cb9e9412b25a984e2c740f4934f19ce4e33ba5fad",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed2.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "3",
+      "seconds": "49.531",
+      "sha256": "bdc8be42ad27f13b37c8a9f164a6f403f8bbee8d9e3b3b3c62a412642ce864df",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed3.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "4",
+      "seconds": "42.609",
+      "sha256": "a92cef9575962fe6c25d597d12e19971212336193c6f7e022dc248647385eb72",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed4.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "5",
+      "seconds": "43.297",
+      "sha256": "6bc09a3fab6e0b2ea8d9fb5e77ce82c6b148508d32ebaf235901bd8c490b62b9",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed5.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "6",
+      "seconds": "42.421",
+      "sha256": "fa789c87259ac176aa371ce1f9dde72bcfe401c12d236229b7bd0533e099471d",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed6.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "7",
+      "seconds": "42.593",
+      "sha256": "c4bdc568bc4e070a674c20944d46b2af59392c0f60da01a4f57509b12de43577",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed7.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "8",
+      "seconds": "43.172",
+      "sha256": "1ec1527d390546087021f2c99acb050536c86dc845e7b4668325dffce450ae35",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed8.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "9",
+      "seconds": "43.265",
+      "sha256": "e9bfaeda09f8c5a11b53bea25cf2a46522cb5dd51c41763eb19e68b4e6adc822",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed9.model"
+    },
+    {
+      "format": "pos",
+      "min_count": "50",
+      "seed": "10",
+      "seconds": "40.89",
+      "sha256": "ceaedbd9cd55e5184d4d1d7436ec99b6e0ac8f33bc2c3edcd5c6aeda8db6d5a0",
+      "status": "trained",
+      "vocabulary": "7003",
+      "file": "runs\\postroman_pos_mc50_seed10.model"
+    }
+  ]
+}

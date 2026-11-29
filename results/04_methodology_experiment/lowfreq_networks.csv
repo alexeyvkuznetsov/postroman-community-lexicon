@@ -1,0 +1,4 @@
+﻿cutoff,removed,nodes,edges,density,components,largest,targets_connected
+10,0,122,942,0.12762498306462539,1,122,True
+20,4,118,871,0.12617702448210924,1,118,True
+50,17,105,684,0.12527472527472527,1,105,True

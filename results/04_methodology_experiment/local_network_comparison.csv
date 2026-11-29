@@ -1,0 +1,12 @@
+﻿lemma,old_nodes,new_nodes,old_edges,new_edges,added_nodes,added_edges,removed_edges
+populus,22,24,24,27,caterua; collectus,caterua–turba; collectus–multitudo; natio–plebs,
+gens,21,22,26,28,multitudo,multitudo–populus; natio–plebs,
+natio,18,21,25,28,debello; pentapolis; plebs,barbara–debello; dispersio–pentapolis; gens–plebs,
+plebs,20,21,24,25,caterua,caterua–turba,
+ciuitas,18,19,27,28,territorium,territorium–urbs,
+ecclesia,29,29,30,30,,,
+congregatio,25,25,28,29,,coetus–collegium,
+societas,21,23,24,27,affinitas; coniungo,affinitas–consortium; coniungo–unio; indiuisus–unitas,
+multitudo,20,21,25,26,caterua,caterua–turba,
+turba,20,22,25,27,collectus; natio,collectus–multitudo; natio–plebs,
+uulgus,26,27,29,30,concionator,concionator–uulgatus,

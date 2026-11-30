@@ -1,4 +1,4 @@
-# Python 3.12 recommended (source experiment used 3.12.8).
+# Python 3.12.8 used for the final numerical calculations.
 numpy>=1.26,<3
 pandas>=2.2,<3
 scipy>=1.12,<2
@@ -8,5 +8,6 @@ leidenalg>=0.10,<1
 gensim==4.4.0
 matplotlib>=3.8,<4
 jupyterlab>=4,<5
-scikit-learn
 seaborn
+# Optional label adjustment in notebook 01:
+adjustText

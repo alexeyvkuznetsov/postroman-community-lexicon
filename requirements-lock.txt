@@ -1,0 +1,9 @@
+# Versions recorded in the final numerical manifests; not a full dependency lock.
+numpy==2.5.5
+pandas==2.3.3
+networkx==3.7
+igraph==1.0.0
+leidenalg==0.12.0
+gensim==4.4.0
+matplotlib==3.11.2
+# Other dependencies: exact versions not recorded.

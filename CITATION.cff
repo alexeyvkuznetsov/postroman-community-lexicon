@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research repository and the accompanying article."
+title: "Postroman community lexicon (450–800 CE)"
+authors:
+  - family-names: Kuznetsov
+    given-names: Alexey
+repository-code: "https://github.com/alexeyvkuznetsov/postroman-community-lexicon"
+version: "20"
+type: software

@@ -1,0 +1,22 @@
+﻿network,number,original_id,targets,nodes,color,p95_match
+p95,1,3,"populus, plebs, gens, natio, multitudo, turba",34,#2a78d6,1.0
+p95,2,2,"ciuitas, congregatio",36,#eb6834,2.0
+p95,3,7,"ecclesia, lex",20,#1baf7a,3.0
+p95,4,5,"societas, fides",29,#8664ad,4.0
+p95,5,1,"uulgus, lingua",36,#c49a36,5.0
+p95,6,0,"exercitus, rex",40,#176e68,6.0
+p95,7,9,grex,14,#b85b87,7.0
+p95,8,6,"familia, genus, stirps",27,#9b6150,8.0
+p95,9,4,"regnum, imperium, patria",30,#78964e,9.0
+p95,10,8,без целевых лемм,14,#cfcec8,10.0
+knn,1,2,"populus, plebs, gens, multitudo, turba",32,#2a78d6,1.0
+knn,2,5,"natio, exercitus",28,#176e68,6.0
+knn,3,1,"ciuitas, ecclesia, congregatio",35,#eb6834,2.0
+knn,4,4,"societas, fides",31,#8664ad,4.0
+knn,5,0,"uulgus, lingua",36,#c49a36,5.0
+knn,6,9,grex,16,#b85b87,7.0
+knn,7,6,"familia, stirps",26,#9b6150,8.0
+knn,8,10,genus,15,#608da5,10.0
+knn,9,3,"regnum, imperium, patria",31,#78964e,9.0
+knn,10,7,rex,19,#cd7680,
+knn,11,8,lex,19,#1baf7a,3.0

@@ -1,4 +1,0 @@
-﻿kind,threshold,nodes,edges,density,components,largest,targets_connected
-exact,0.40261461589947795,122,942,0.12762498306462539,1,122,True
-grid,0.4,122,959,0.12992819401165154,1,122,True
-knn,,122,658,0.08914781194960032,1,122,True

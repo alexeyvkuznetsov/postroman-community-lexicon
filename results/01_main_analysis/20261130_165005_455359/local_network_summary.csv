@@ -1,0 +1,24 @@
+﻿lemma,nodes,edges,first_neighbors,other_targets
+populus,24,27,"plebs, gens, turba, israel, multitudo, iudaeus","plebs (1), gens (1), natio (2), multitudo (1), turba (1), grex (2)"
+plebs,21,25,"populus, grex, gens, turba, natio, multitudo","populus (1), gens (1), natio (1), multitudo (1), turba (1), grex (1)"
+gens,22,28,"natio, iudaea, dispersio, populus, plebs, crediturus","populus (1), plebs (1), natio (1), multitudo (2), turba (2), grex (2)"
+natio,21,28,"gens, barbara, anglus, saxones, dispersio, brittones","populus (2), plebs (2), gens (1)"
+ciuitas,19,28,"urbs, regio, oppidum, insula, prouincia, castrum",
+ecclesia,29,30,"ciuitas, ecclesiasticus, congregatio, synodus, basilica, monasterium","ciuitas (1), congregatio (1)"
+congregatio,25,29,"monasterium, coetus, coenubium, collegium, monachus, conuentus",
+societas,23,27,"consortium, unio, unitas, concordia, dissocio, collegium",
+multitudo,21,26,"turba, innumerabilis, numerositas, populus, collectus, plebs","populus (1), plebs (1), gens (2), turba (1), grex (2)"
+turba,22,27,"multitudo, populus, confluo, plebs, caterua, agmen","populus (1), plebs (1), gens (2), natio (2), multitudo (1), grex (2)"
+uulgus,27,30,"ferus, portentum, uulgatus, promiscuus, trux, loquax",
+exercitus,20,28,"proelium, gothus, alamannus, alanus, uandales, suebus",
+grex,11,24,"ouilis, ouis, ouile, caula, pastor, grego",
+familia,29,29,"possessio, cognatio, nobilis, stirps, senator, nepos",stirps (1)
+genus,22,28,"geno, species, specificus, differentia, specio, natura",stirps (2)
+stirps,31,30,"prosapia, tribus, progenies, cognatio, proles, progigno",familia (2)
+regnum,26,29,"imperium, regno, hereditas, patria, ducatus, principatus","imperium (1), patria (1)"
+imperium,24,28,"principatus, sceptrum, dicio, regnum, monarchia, augustus","regnum (1), patria (2)"
+rex,22,29,"rego, dux, hlodoueus, pippinus, dagobertus, childebertus",
+patria,30,30,"patrius, temporalia, ciuis, regnum, peregrinatio, habitatio","regnum (1), imperium (2)"
+fides,19,26,"fide, fidus, fido, religio, doctrina, credulitas",
+lingua,23,28,"labium, loquela, os, sermo, organum, locutio",
+lex,21,29,"praeceptum, decalogus, mandatum, legalis, obseruatio, moses",

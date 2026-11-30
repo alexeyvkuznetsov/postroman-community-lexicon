@@ -1,7 +1,0 @@
-﻿a,b,together,runs,fraction
-populus,gens,50,50,1.0
-populus,natio,0,50,0.0
-populus,plebs,27,50,0.54
-gens,natio,0,50,0.0
-gens,plebs,27,50,0.54
-natio,plebs,0,50,0.0

@@ -17,6 +17,6 @@ __pycache__/
 #!/models/.gitkeep
 /raw_xml/*
 !/raw_xml/.gitkeep
-/publication/
+publication/
 /data/corpus_*.txt
 /data/texts/

@@ -18,6 +18,5 @@ __pycache__/
 /raw_xml/*
 !/raw_xml/.gitkeep
 publication/
-publication2/
 /data/corpus_*.txt
 /data/texts/

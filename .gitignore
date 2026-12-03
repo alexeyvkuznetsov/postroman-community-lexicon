@@ -4,7 +4,6 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 .vscode/
-.publication/
 .idea/
 *.zip
 #*.model
@@ -18,5 +17,6 @@ __pycache__/
 #!/models/.gitkeep
 /raw_xml/*
 !/raw_xml/.gitkeep
+/publication/
 /data/corpus_*.txt
 /data/texts/

@@ -9,5 +9,6 @@ gensim==4.4.0
 matplotlib>=3.8,<4
 jupyterlab>=4,<5
 seaborn
+filelock>=3.13,<4
 # Optional label adjustment in notebook 01:
 adjustText

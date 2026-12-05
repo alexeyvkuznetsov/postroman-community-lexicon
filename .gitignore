@@ -10,7 +10,8 @@ __pycache__/
 *.vec
 *.xml
 /data/input_manifest.local.json
-#/results/
+/results/*/20??????_??????_*/
+/figures/main_analysis/20??????_??????_*/
 
 # Local source files; never commit before licence review
 #/models/*
@@ -20,3 +21,10 @@ __pycache__/
 publication/
 /data/corpus_*.txt
 /data/texts/
+
+# Local reruns, publication artwork and manuscript drafts
+/work/
+/figures/article/
+/figures/publication_v*/
+/figures/regenerated/
+/article_ru*.md

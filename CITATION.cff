@@ -5,5 +5,4 @@ authors:
   - family-names: Kuznetsov
     given-names: Alexey
 repository-code: "https://github.com/alexeyvkuznetsov/postroman-community-lexicon"
-version: "20"
 type: software
